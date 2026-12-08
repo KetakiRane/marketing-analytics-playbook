@@ -23,10 +23,10 @@ You can read a marketing report and know what each number means.
 | No. | Chapter | What it answers | Status |
 | --- | --- | --- | --- |
 | B1 | [What marketing analytics is](basics/b1-what-marketing-analytics-is.md) | Which questions it answers, and who uses the answers | published |
-| B2 | The channels | A channel is one place you reach people: search ads, social ads, display ads, streaming TV, email, text messages | coming soon |
+| B2 | [The channels](basics/b2-the-channels.md) | A channel is one place you reach people: search ads, social ads, display ads, streaming TV, email, text messages | published |
 | B3 | [The funnel](basics/b3-the-funnel.md) | A funnel is the steps from seeing an ad to buying | published |
-| B4 | The core numbers | ROAS is revenue divided by ad spend. CAC is the cost to gain one customer. CPL is the cost to gain one lead. Click-through rate is the share who click. Conversion rate is the share who buy. Retention rate is the share who stay. | coming soon |
-| B5 | How tracking works | UTM tags are labels on a link that show where a visit came from. Pixels are small bits of code that record what visitors do. How both break. | coming soon |
+| B4 | [The core numbers](basics/b4-the-core-numbers.md) | ROAS is revenue divided by ad spend. CAC is the cost to gain one customer. CPL is the cost to gain one lead. Click-through rate is the share who click. Conversion rate is the share who buy. Retention rate is the share who stay. | published |
+| B5 | [How tracking works](basics/b5-how-tracking-works.md) | UTM tags are labels on a link that show where a visit came from. Pixels are small bits of code that record what visitors do. How both break. | published |
 | B6 | Credit vs. cause | Attribution gives a sale to an ad. Incrementality asks whether the ads caused sales that would not have happened anyway. Why they differ. | coming soon |
 | B7 | Reading a dashboard | A dashboard is a page of numbers. Why it needs one meaning for each number. | coming soon |
 | B8 | First SQL for campaign data | SQL is a language for asking a database questions. Count clicks, spend, and sales by channel and by week. | coming soon |
